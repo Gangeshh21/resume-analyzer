@@ -1,19 +1,13 @@
+import { Link } from "react-router-dom";
+
 function Navbar() {
   return (
-    <nav className="bg-white shadow-sm">
-      <div className="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+    <nav>
+      <h2>AI Resume Analyzer</h2>
 
-        <h1 className="text-2xl font-bold text-blue-600">
-          AI Resume Analyzer
-        </h1>
-
-        <ul className="flex gap-8 font-medium">
-          <li className="cursor-pointer hover:text-blue-600">Home</li>
-          <li className="cursor-pointer hover:text-blue-600">Features</li>
-          <li className="cursor-pointer hover:text-blue-600">Upload</li>
-        </ul>
-
-      </div>
+      <Link to="/">Home</Link>
+      <Link to="/upload">Upload</Link>
+      <Link to="/result">Result</Link>
     </nav>
   );
 }
